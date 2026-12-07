@@ -1,6 +1,6 @@
 {
   "name": "DUNGO",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "image": "https://microsoft.com",
   "onCreateCommand": "cargo build",
   "postAttachCommand": "cargo run",
   "features": {}
