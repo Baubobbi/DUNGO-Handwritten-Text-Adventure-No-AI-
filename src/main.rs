@@ -6,6 +6,7 @@ const WWIDTH: i32 = 50;
 const WHEIGHT: i32 = 20;
 
 const PLR_CHAR: &str = "\x1b[97m&\x1b[37m";
+const NPC_CHAR: &str = "{Effect.BLINK}𖠋{Effect.BLINK}";
 
 static mut PlrX: i32 = 3;
 static mut PlrY: i32 = 3;
@@ -17,12 +18,11 @@ fn DrawMap() {
             let mut _CurrChar = "";
             
             unsafe {
-                
-	    	    if PlrX == x && PlrY == y {
+                if PlrX == x && PlrY == y {
                     _CurrChar = PLR_CHAR;
 			    } else {
                     _CurrChar = WCHAR;
-				}
+		        }
             }
             print!("{}", _CurrChar);
         }
@@ -99,4 +99,3 @@ fn main() {
         PlrNextMove(&ans.trim());
     }
 }
-
