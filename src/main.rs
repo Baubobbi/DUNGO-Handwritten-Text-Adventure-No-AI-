@@ -2,8 +2,8 @@ use std::io::{self, Write};
 //use std::thread;
 
 const WCHAR: &str = "\x1b[32m·\x1b[37m";
-const WWIDTH: i32 = 50;
-const WHEIGHT: i32 = 20;
+const WWIDTH: i32 = 10;
+const WHEIGHT: i32 = 10;
 
 const PLR_CHAR: &str = "\x1b[97m&\x1b[37m";
 const QUESTER_CHAR: &str = "\x1b[95m🗪\x1b[37m";
@@ -12,8 +12,8 @@ const QUESTER_CHAR: &str = "\x1b[95m🗪\x1b[37m";
 static mut PlrX: i32 = 3;
 static mut PlrY: i32 = 3;
 
-static mut QuesterX: i32 = 10;
-static mut QuesterY: i32 = 3;
+static mut QuesterX: i32 = 6;
+static mut QuesterY: i32 = 7;
 
 
 fn DrawMap() {
