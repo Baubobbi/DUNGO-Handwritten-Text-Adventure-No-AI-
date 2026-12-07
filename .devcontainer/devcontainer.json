@@ -1,6 +1,0 @@
-{
-    "name": "DUNGO",
-    "image": "https://microsoft.com",
-    "onCreateCommand": "cargo build",
-    "postAttachCommand": "cargo run"
-}
