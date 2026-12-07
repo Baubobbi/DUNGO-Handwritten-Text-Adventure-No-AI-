@@ -6,29 +6,39 @@ const WWIDTH: i32 = 50;
 const WHEIGHT: i32 = 20;
 
 const PLR_CHAR: &str = "\x1b[97m&\x1b[37m";
-const NPC_CHAR: &str = "{Effect.BLINK}𖠋{Effect.BLINK}";
+const QUESTER_CHAR: &str = "\x1b[95m🗪\x1b[37m";
 
+// ich weiss structs währen hier schlauer aber bin mir gerade zu gemütlich
 static mut PlrX: i32 = 3;
 static mut PlrY: i32 = 3;
 
+static mut QuesterX: i32 = 10;
+static mut QuesterY: i32 = 3;
 
-fn DrawMap() { 
+
+fn DrawMap() {
     for y in 0..WHEIGHT {
         for x in 0..WWIDTH {
             let mut _CurrChar = "";
             
+            // TODO: unsafe weck und mayber könnte
+            // ich die coordinaten in ein array speichern und das alles mit
+            // nem for loop durchgehen...
             unsafe {
                 if PlrX == x && PlrY == y {
                     _CurrChar = PLR_CHAR;
-			    } else {
+			    } else if QuesterX == x && QuesterY == y {
+                    _CurrChar = QUESTER_CHAR;
+                } else {
                     _CurrChar = WCHAR;
-		        }
-            }
+                }
+		    }
+            
             print!("{}", _CurrChar);
         }
-        // trennt alles was noch kommt von der map
-        println!("");
     }
+    // trennt alles was noch kommt von der map
+    println!("");
 }
 
 fn PlrNextMove(direct: &str) {
@@ -70,25 +80,7 @@ fn main() {
 
         print!("\x1B[2J \x1B[H");
 
-        for y in 0..WHEIGHT {
-            for x in 0..WWIDTH {
-                let mut _CurrChar = "";
-                
-                unsafe {
-
-                    if PlrX == x && PlrY == y {
-                        _CurrChar = PLR_CHAR;
-                    } else {
-                        _CurrChar = WCHAR;
-                    }
-                
-                }
-
-                print!("{}", _CurrChar);
-            }
-
-            println!("");
-        }
+        DrawMap();
         
         PrintStrNOW("What Move Next?: ");
 	
