@@ -1,7 +1,8 @@
 {
   "name": "DUNGO",
-  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/rust:1": {}
+  },
   "onCreateCommand": "cargo build",
-  "postAttachCommand": "cargo run",
-  "features": {}
+  "postAttachCommand": "cargo run"
 }
