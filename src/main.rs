@@ -32,13 +32,13 @@ fn DrawMap() {
                 } else {
                     _CurrChar = WCHAR;
                 }
-		    }
+	    	}
             
             print!("{}", _CurrChar);
         }
+
+        println!("");
     }
-    // trennt alles was noch kommt von der map
-    println!("");
 }
 
 fn PlrNextMove(direct: &str) {
@@ -62,6 +62,7 @@ fn PrintStrNOW(msg: &str) {
 
 fn main() {
     
+    // menu loop lol
     loop {
         println!("  \x1b#3\x1b[102mD\x1b[100mU\x1b[102mN\x1b[100mG\x1b[102mO\x1b[0m\n----------");
     
@@ -75,7 +76,8 @@ fn main() {
             break;
         }
     }
-    
+
+    // game loop
     loop {
 
         print!("\x1B[2J \x1B[H");
