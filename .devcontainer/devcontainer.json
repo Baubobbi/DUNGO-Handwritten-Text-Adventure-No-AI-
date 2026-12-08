@@ -1,0 +1,8 @@
+{
+  "name": "DUNGO",
+  "features": {
+    "ghcr.io/devcontainers/features/rust:1": {}
+  },
+  "onCreateCommand": "cargo build",
+  "postAttachCommand": "cargo run"
+}

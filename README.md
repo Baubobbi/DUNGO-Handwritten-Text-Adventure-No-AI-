@@ -1,1 +1,1 @@
-[![PLAY IN BROWSER](https://github.com)](https://codespaces.new<Baubobbi>/<DUNGO>)
+[![Test in Codespace](https://github.com)](https://codespaces.new)
