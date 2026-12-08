@@ -1,3 +1,6 @@
+## DUNGO
+A simple text based adventure i wrote to teach myself Rust. No AI used because that defeats the whole purpose.
+
 ## Wrote everything in Vim
 I tried to do everything from writing the code, running and pushing to github in Vim
 because why not. Its stylish :D
